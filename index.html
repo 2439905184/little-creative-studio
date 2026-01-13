@@ -7,37 +7,89 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>小沙盒工作室</title>
     <style>
+        body
+        {
+            margin:0;
+        }
         nav{
-            background-color: greenyellow;
+            background-color: #2185d0;
+            height: 49px;
+            display: flex; /* 使用flexbox布局 */
+            align-items: center; /* 垂直居中 */
+            padding: 0 10px; /* 添加左右边距 */
+        }
+        nav >a
+        {
+            color: white;
+            text-decoration-line: none;
+            padding: 8px 12px; /* 添加内边距使链接更好点击 */
+            border-radius: 4px; /* 添加圆角 */
+            margin-right: 5px; /* 添加右边距 */
+            display: inline-block; /* 确保显示为块级元素 */
+            line-height: 32px; /* 设置行高与高度一致实现文字垂直居中 */
+        }
+        nav >a:hover
+        {
+            background-color: #1e7bc0;
+        }
+        nav >a:active
+        {
+            background-color: #8ab6d8;
+        }
+        nav > a.current
+        {
+            background-color: #8ab6d8;
+        }
+        #content{
+            margin-left: 8px;
         }
     </style>
 </head>
 
 <body>
     <nav>
-        <a href="game.html">游戏</a>
-        <a href="software.html">软件</a>
-        <a href="https://www.missevan.com/mdrama/66736">自制音乐</a>
-        <a href="anime.html">自制动画</a>
-        <a href="https://space.bilibili.com/26680057?spm_id_from=333.1007.0.0">B站官方号</a>
-        <a href="jishu.html">技术研究</a>
-        <a href="history.html">发展历史</a>
-        <a href="about.html">关于小沙盒</a>
-        <a href="pgy.html">蒲公英内测分发上的app</a>
+        <a target="_blank" href="game.html">游戏</a>
+        <a target="_blank" href="software.html">软件</a>
+        <a target="_blank" href="https://www.missevan.com/mdrama/66736">自制音乐</a>
+        <a target="_blank" href="anime.html">自制动画</a>
+        <a target="_blank" href="https://space.bilibili.com/26680057?spm_id_from=333.1007.0.0">B站官方号</a>
+        <a target="_blank" href="jishu.html">技术研究</a>
+        <a target="_blank" href="history.html">发展历史</a>
+        <a target="_blank" href="about.html">关于小沙盒</a>
+        <a target="_blank" href="pgy.html">蒲公英内测分发上的app</a>
     </nav>
+    <div id="content">
     <h2>后话</h2>
     <p>目前工作室就我一个主力，真够肝的，还没能盈利TAT</p>
     <h2>加入我们</h2>
     <p>小沙盒工作室的工作众多，不一定能够养活自己，但我们愿意为梦想拼搏，现在不行，不代表以后不行。</p>
     <p>在这里，你可以是音乐家、插画师、编程技术大佬、独立游戏开发大佬、我们期待你的加入。</p>
     <p>总有一天，小沙盒可以成功的！</p>
-    <h2>一起打造最一流的全能技术游戏公司</h2>
-    <p>小沙盒不仅仅想成为一家出色的游戏公司，在成为世界一流的全能型公司（包括多媒体专业软件）的路上，我们真诚地欢迎每一位有共同理想的人</p>
+    <h2>一起打造最一流的全能网络公司</h2>
+    <p>小沙盒不仅仅想成为一家出色的网络公司，游戏公司，多媒体公司，更想在成为世界一流的全能型公司（包括多媒体专业软件）的路上，我们真诚地欢迎每一位有共同理想的人</p>
     <!-- <img width="700" src="https://images.gitee.com/uploads/images/2021/0307/171707_83ca88d7_4804503.jpeg"> -->
     <h2>小沙盒个工作模式</h2>
     <p>异地办公，需要自备电脑，学习git使用。工作室统一使用git进行协作</p>
     <!-- <p>小沙盒喜欢去中心化结构，会在软件和游戏中尝试加入去中心化技术，甚至服务器也是去中心化的。我们也会在游戏中加入强人工智能，用于增强游戏体验</p> -->
     <h2>有关链接</h2>
     <a href="https://2439905184.github.io/littlesandbox2/">github上的主页</a>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+                const nav = document.querySelector('nav');
+                const links = nav.querySelectorAll('a');
+                
+                // 为每个链接添加点击事件监听器
+                links.forEach(function(link) {
+                    link.addEventListener('click', function(e) {
+                        // 移除所有链接的current类
+                        links.forEach(l => l.classList.remove('current'));
+                        
+                        // 给当前点击的链接添加current类
+                        this.classList.add('current');
+                    });
+                });
+            });
+    </script>
+</div>
 </body>
 </html>
