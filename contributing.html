@@ -1,16 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>开源软件贡献</title>
+    <meta name="description" content="小沙盒工作室向上游开源项目提交的贡献记录。">
+    <meta name="theme-color" content="#0f4c81">
+    <title>开源软件贡献 | 小沙盒工作室</title>
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232185d0'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E6%B2%99%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js" defer></script>
 </head>
+
 <body>
-    <ol>
-        <li><a href="https://github.com/opentoonz/opentoonz_docs/pull/240">2026/1/24 贡献opentoonz用户手册汉化</a></li>
-        <li><a href="https://github.com/lunarhash/PoTranslator/pull/1">2026/1/25 PoTranslator-新增腾讯API支持，新增--api参数指定使用哪种API进行翻译，更新readme #1</a></a></li>
-        <li><a href="https://github.com/Kazane-Akane/virus-jadtre.ax-/pull/2">2026/5/13-修复jadtre.ax专杀软件代码存在的问题：修复不能编译的问题 保留所有业务逻辑功能与原始代码一致</a></li>
-    </ol>
+    <header class="site-header">
+        <div class="nav-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">沙</span>
+                <span class="brand-text">小沙盒工作室<small>Little Sandbox Studio</small></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="主导航">
+                <a href="game.html">游戏</a>
+                <a href="software.html">软件</a>
+                <a href="website.html">网站</a>
+                <a href="https://www.missevan.com/mdrama/66736" target="_blank" rel="noopener">自制音乐</a>
+                <a href="anime.html">自制动画</a>
+
+                <div class="nav-more">
+                    <button class="more-btn" type="button" aria-expanded="false" aria-controls="moreMenu">
+                        更多
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="more-menu" id="moreMenu">
+                        <a href="mulitmedia.html">多媒体作品集</a>
+                        <a href="https://space.bilibili.com/26680057?spm_id_from=333.1007.0.0" target="_blank"
+                            rel="noopener">B站官方号</a>
+                        <a href="jishu.html">技术研究</a>
+                        <a href="history.html">发展历史</a>
+                        <a href="about.html">关于小沙盒</a>
+                        <a href="pgy.html">蒲公英内测分发上的app</a>
+                        <a href="contributing.html" aria-current="page">开源软件贡献</a>
+                        <a href="年度总结.html">年度总结视频合集</a>
+                    </div>
+                </div>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="wrap">
+                <nav class="breadcrumb" aria-label="面包屑">
+                    <a href="index.html">首页</a>
+                    <span class="sep" aria-hidden="true">/</span>
+                    <span aria-current="page">开源软件贡献</span>
+                </nav>
+                <div class="page-heading">
+                    <span class="page-icon" aria-hidden="true">献</span>
+                    <div>
+                        <span class="kicker">Open Source</span>
+                        <h1>开源软件贡献</h1>
+                    </div>
+                </div>
+                <p class="page-lead">向上游开源项目提交的一些 Pull Request 与文档贡献，让好用的工具变得更好用。</p>
+            </div>
+        </section>
+
+        <div class="wrap page-body">
+            <section class="content-section" aria-labelledby="pr-title" data-reveal>
+                <div class="section-head compact">
+                    <span class="kicker">Pull Requests</span>
+                    <h2 id="pr-title">贡献记录</h2>
+                </div>
+                <ol class="entry-list">
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.1.24</span>
+                            <a class="entry-link" href="https://github.com/opentoonz/opentoonz_docs/pull/240"
+                                target="_blank" rel="noopener">贡献 opentoonz 用户手册汉化</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.1.25</span>
+                            <a class="entry-link" href="https://github.com/lunarhash/PoTranslator/pull/1"
+                                target="_blank" rel="noopener">PoTranslator - 新增腾讯 API 支持</a>
+                            <span class="entry-note">新增 --api 参数指定使用哪种 API 进行翻译，更新 README #1</span>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.13</span>
+                            <a class="entry-link"
+                                href="https://github.com/Kazane-Akane/virus-jadtre.ax-/pull/2" target="_blank"
+                                rel="noopener">修复 jadtre.ax 专杀软件代码存在的问题</a>
+                            <span class="entry-note">修复不能编译的问题，保留所有业务逻辑功能与原始代码一致</span>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="cta-panel" aria-labelledby="pr-more" data-reveal>
+                <span class="kicker">GitHub</span>
+                <h2 id="pr-more">一起参与开源</h2>
+                <p>工作室的软件与工具大多开源，欢迎在 GitHub 上查看代码、提交 issue 或一起完善。</p>
+                <div class="cta-actions">
+                    <a class="btn btn-primary" href="https://github.com/2439905184" target="_blank"
+                        rel="noopener">前往 GitHub</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark" aria-hidden="true">沙</span>
+                <div>
+                    <strong>小沙盒工作室</strong>
+                    <p>自由 · 平等 · 健康 · 合作 · 共享 · 互利共赢<br>小沙子们联合起来，就是无限沙盒世界。</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="game.html">游戏</a></li>
+                    <li><a href="software.html">软件</a></li>
+                    <li><a href="website.html">网站</a></li>
+                    <li><a href="mulitmedia.html">多媒体作品集</a></li>
+                    <li><a href="history.html">发展历史</a></li>
+                    <li><a href="about.html">关于小沙盒</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>联系方式</h3>
+                <div class="contact-chips">
+                    <button class="contact-chip" type="button" data-copy="2439905184"
+                        aria-label="QQ 2439905184（点击复制）">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-4-.9L3 20l1-4.5a8.4 8.4 0 1 1 17-4Z" />
+                        </svg>
+                        QQ <strong>2439905184</strong>
+                    </button>
+                    <button class="contact-chip" type="button" data-copy="13023335265"
+                        aria-label="微信 13023335265（点击复制）">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="3" />
+                            <path d="m7 10 5 3.5L17 10" />
+                        </svg>
+                        微信 <strong>13023335265</strong>
+                    </button>
+                </div>
+                <p class="copy-hint">点击号码即可复制</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2020–2026 小沙盒工作室</span>
+            <span>小小的沙盒，无限的世界。</span>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
+
 </html>

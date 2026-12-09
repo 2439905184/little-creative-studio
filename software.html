@@ -1,43 +1,362 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>软件</title>
+    <meta name="description" content="小沙盒工作室开发的软件、工具与开源项目。">
+    <meta name="theme-color" content="#0f4c81">
+    <title>软件 | 小沙盒工作室</title>
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232185d0'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E6%B2%99%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js" defer></script>
 </head>
+
 <body>
-    <ol>
-        <li>2022.8.25 <a href="https://github.com/2439905184/Loops">Loops作曲软件</a></li>
-        <li>2022.8.27 <a href="https://github.com/2439905184/TerasologyLauncher-Nim">Terasology第三方游戏启动器</a></li>
-        <li>2023.7.23 <a href="https://2439905184.itch.io/16beat-drumline-editor">三线谱编辑器</a></li>
-        <li>2025.6.18 <a href="https://2439905184.itch.io/submaker">submaker</a></li>
-        <li>2023.8.19 <a href="https://2439905184.itch.io/musictimer">安卓催眠定时器</a></li>
-        <li>2025.3.23 <a href="https://gitee.com/h128/special-file-maker">win7特殊文件创建工具</a></li>
-        <li>2025.6.22 <a href="https://gitee.com/h128/music-bar-calculator">音乐小节时间计算器</a></li>
-        <li>2025.9.24 <a href="https://gitee.com/h128/media-recorder">多媒体信息记录器-godot版</a></li>
-        <li>2025.10.10 <a href="https://gitee.com/h128/media-recorder-aardio">多媒体信息记录器-aardio版</a></li>
-        <li>2025.10.16 <a href="https://gitee.com/h128/online-subliminal-maker">在线subliminal制作器</a></li>
-        <li>2025.12.18 <a href="https://gitee.com/h128/rpgmvp2png-nim-port">rpgmvp2png-nim-port</a></li>
-        <li>2025.12.18 <a href="https://gitee.com/h128/rpgmvp2png_androlua">rpgmvp2png-androlua</a></li>
-        <li>2026.2.13 <a href="https://codeberg.org/2439905184/PixiTrackerX-love2d">PixiTrackerX-love2d</a></li>
-        <li>2026.2.13 <a href="https://codeberg.org/2439905184/alternatives_on_windows">alternatives_on_windows</a></li>
-        <li>2026.4.22 <a href="https://codeberg.org/2439905184/galTree">galTree-galgame/视觉小说多分支选项剧情树状图编辑器</a></li>
-        <li>2026.5.10 <a href="https://codeberg.org/2439905184/SevenLineScoreMIDIViewer">七线谱渲染引擎</a></li>
-        <li>2026.5.12 <a href="https://codeberg.org/2439905184/horizonTracker">Tracker Pro - 基于浏览器的多轨道音乐音序器</a></li>
-        <li>2026.5.12 <a href="https://codeberg.org/2439905184/aarTool">aarTool-这是一个用nim语言编写的命令行程序，用于在termux上面创建安卓aar工程和打包aar(调用gradle)</a></li>
-        <li>2026.5.13 <a href="https://codeberg.org/2439905184/gitHttpProxySwitcher">git多配置http代理切换工具</a></li>
-        <li>2026.5.14 <a href="https://codeberg.org/2439905184/infp-video-Emotion-Line-Diagram-Editor-codeberg">infp专属视频情感折线图编辑器</a></li>
-        <li>2026.5.15 <a href="https://codeberg.org/2439905184/xuyu">絮语-聊天记录html渲染器</a></li>
-        <li>2026.5.29 <a href="https://www.pgyer.com/duomeitixinxijiluqi">安卓追剧看书进度记录器</a></li>
-        <li>2026.6.7 <a href="https://gitee.com/h128/abc2seven">abc2sevenPy</a>（abc、musicXML）转七线谱转换器</li>
-        <li>2026.7.2 <a href="https://gitee.com/h128/license">开源协议选择器</a></li>
-        <li>2026.7.11 <a href="https://gitee.com/h128/friendly-chat-design">心灵伙伴 · 温暖聊天</a></li>
-        <li>2026.8.8 <a href="https://gitee.com/h128/dns-ping">批量ping dns优化检测工具</a></li>
-        <li>2026.10.4 <a href="https://gitee.com/h128/sheet4-music-editor">四线谱h5编辑器</a></li>
-        <li>2026.11.08 <a href="https://gitee.com/h128/ssp">open-ssp.js 伪春菜的开源自主实现版</a></li>
-        <li>2026.11.09 <a href="https://gitee.com/h128/java-apk-signer-gui">轻量级apk签名图形化工具 jdk8</a></li>
-        <li>2026.12.6 <a href="https://gitee.com/h128/bv2av-py">bv2av-py-bilibili的bv号和av号互转工具</a></li>
-    </ol>
+    <header class="site-header">
+        <div class="nav-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">沙</span>
+                <span class="brand-text">小沙盒工作室<small>Little Sandbox Studio</small></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="主导航">
+                <a href="game.html">游戏</a>
+                <a href="software.html" aria-current="page">软件</a>
+                <a href="website.html">网站</a>
+                <a href="https://www.missevan.com/mdrama/66736" target="_blank" rel="noopener">自制音乐</a>
+                <a href="anime.html">自制动画</a>
+
+                <div class="nav-more">
+                    <button class="more-btn" type="button" aria-expanded="false" aria-controls="moreMenu">
+                        更多
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="more-menu" id="moreMenu">
+                        <a href="mulitmedia.html">多媒体作品集</a>
+                        <a href="https://space.bilibili.com/26680057?spm_id_from=333.1007.0.0" target="_blank"
+                            rel="noopener">B站官方号</a>
+                        <a href="jishu.html">技术研究</a>
+                        <a href="history.html">发展历史</a>
+                        <a href="about.html">关于小沙盒</a>
+                        <a href="pgy.html">蒲公英内测分发上的app</a>
+                        <a href="contributing.html">开源软件贡献</a>
+                        <a href="年度总结.html">年度总结视频合集</a>
+                    </div>
+                </div>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="wrap">
+                <nav class="breadcrumb" aria-label="面包屑">
+                    <a href="index.html">首页</a>
+                    <span class="sep" aria-hidden="true">/</span>
+                    <span aria-current="page">软件</span>
+                </nav>
+                <div class="page-heading">
+                    <span class="page-icon" aria-hidden="true">软</span>
+                    <div>
+                        <span class="kicker">Software</span>
+                        <h1>软件</h1>
+                    </div>
+                </div>
+                <p class="page-lead">从作曲、音频处理到开发辅助工具，持续更新的开源软件与小工具集合。按发布时间排列，新的在上方逐渐累积。</p>
+            </div>
+        </section>
+
+        <div class="wrap page-body">
+            <section class="content-section" aria-labelledby="software-title" data-reveal>
+                <div class="section-head compact">
+                    <span class="kicker">Projects</span>
+                    <h2 id="software-title">软件作品</h2>
+                </div>
+                <ol class="entry-list">
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2022.8.25</span>
+                            <a class="entry-link" href="https://github.com/2439905184/Loops" target="_blank"
+                                rel="noopener">Loops 作曲软件</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2022.8.27</span>
+                            <a class="entry-link"
+                                href="https://github.com/2439905184/TerasologyLauncher-Nim" target="_blank"
+                                rel="noopener">Terasology 第三方游戏启动器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2023.7.23</span>
+                            <a class="entry-link" href="https://2439905184.itch.io/16beat-drumline-editor"
+                                target="_blank" rel="noopener">三线谱编辑器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2023.8.19</span>
+                            <a class="entry-link" href="https://2439905184.itch.io/musictimer" target="_blank"
+                                rel="noopener">安卓催眠定时器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.3.23</span>
+                            <a class="entry-link" href="https://gitee.com/h128/special-file-maker" target="_blank"
+                                rel="noopener">win7 特殊文件创建工具</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.6.18</span>
+                            <a class="entry-link" href="https://2439905184.itch.io/submaker" target="_blank"
+                                rel="noopener">submaker</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.6.22</span>
+                            <a class="entry-link" href="https://gitee.com/h128/music-bar-calculator" target="_blank"
+                                rel="noopener">音乐小节时间计算器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.9.24</span>
+                            <a class="entry-link" href="https://gitee.com/h128/media-recorder" target="_blank"
+                                rel="noopener">多媒体信息记录器 - godot 版</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.10.10</span>
+                            <a class="entry-link" href="https://gitee.com/h128/media-recorder-aardio" target="_blank"
+                                rel="noopener">多媒体信息记录器 - aardio 版</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.10.16</span>
+                            <a class="entry-link" href="https://gitee.com/h128/online-subliminal-maker" target="_blank"
+                                rel="noopener">在线 subliminal 制作器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.12.18</span>
+                            <a class="entry-link" href="https://gitee.com/h128/rpgmvp2png-nim-port" target="_blank"
+                                rel="noopener">rpgmvp2png-nim-port</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2025.12.18</span>
+                            <a class="entry-link" href="https://gitee.com/h128/rpgmvp2png_androlua" target="_blank"
+                                rel="noopener">rpgmvp2png-androlua</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.2.13</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/PixiTrackerX-love2d"
+                                target="_blank" rel="noopener">PixiTrackerX-love2d</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.2.13</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/alternatives_on_windows"
+                                target="_blank" rel="noopener">alternatives_on_windows</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.4.22</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/galTree" target="_blank"
+                                rel="noopener">galTree</a>
+                            <span class="entry-note">galgame / 视觉小说多分支选项剧情树状图编辑器</span>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.10</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/SevenLineScoreMIDIViewer"
+                                target="_blank" rel="noopener">七线谱渲染引擎</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.12</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/horizonTracker" target="_blank"
+                                rel="noopener">Tracker Pro - 基于浏览器的多轨道音乐音序器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.12</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/aarTool" target="_blank"
+                                rel="noopener">aarTool</a>
+                            <span class="entry-note">用 nim 语言编写的命令行程序，用于在 termux 上创建安卓 aar 工程和打包 aar（调用 gradle）</span>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.13</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/gitHttpProxySwitcher"
+                                target="_blank" rel="noopener">git 多配置 http 代理切换工具</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.14</span>
+                            <a class="entry-link"
+                                href="https://codeberg.org/2439905184/infp-video-Emotion-Line-Diagram-Editor-codeberg"
+                                target="_blank" rel="noopener">infp 专属视频情感折线图编辑器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.15</span>
+                            <a class="entry-link" href="https://codeberg.org/2439905184/xuyu" target="_blank"
+                                rel="noopener">絮语 - 聊天记录 html 渲染器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.5.29</span>
+                            <a class="entry-link" href="https://www.pgyer.com/duomeitixinxijiluqi" target="_blank"
+                                rel="noopener">安卓追剧看书进度记录器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.6.7</span>
+                            <a class="entry-link" href="https://gitee.com/h128/abc2seven" target="_blank"
+                                rel="noopener">abc2sevenPy</a>
+                            <span class="entry-note">abc、musicXML 转七线谱转换器</span>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.7.2</span>
+                            <a class="entry-link" href="https://gitee.com/h128/license" target="_blank"
+                                rel="noopener">开源协议选择器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.7.11</span>
+                            <a class="entry-link" href="https://gitee.com/h128/friendly-chat-design" target="_blank"
+                                rel="noopener">心灵伙伴 · 温暖聊天</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.8.8</span>
+                            <a class="entry-link" href="https://gitee.com/h128/dns-ping" target="_blank"
+                                rel="noopener">批量 ping dns 优化检测工具</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.10.4</span>
+                            <a class="entry-link" href="https://gitee.com/h128/sheet4-music-editor" target="_blank"
+                                rel="noopener">四线谱 h5 编辑器</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.11.08</span>
+                            <a class="entry-link" href="https://gitee.com/h128/ssp" target="_blank"
+                                rel="noopener">open-ssp.js 伪春菜的开源自主实现版</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.11.09</span>
+                            <a class="entry-link" href="https://gitee.com/h128/java-apk-signer-gui" target="_blank"
+                                rel="noopener">轻量级 apk 签名图形化工具 jdk8</a>
+                        </div>
+                    </li>
+                    <li class="entry">
+                        <div class="entry-body">
+                            <span class="entry-date">2026.12.6</span>
+                            <a class="entry-link" href="https://gitee.com/h128/bv2av-py" target="_blank"
+                                rel="noopener">bv2av-py - bilibili 的 bv 号和 av 号互转工具</a>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark" aria-hidden="true">沙</span>
+                <div>
+                    <strong>小沙盒工作室</strong>
+                    <p>自由 · 平等 · 健康 · 合作 · 共享 · 互利共赢<br>小沙子们联合起来，就是无限沙盒世界。</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="game.html">游戏</a></li>
+                    <li><a href="software.html">软件</a></li>
+                    <li><a href="website.html">网站</a></li>
+                    <li><a href="mulitmedia.html">多媒体作品集</a></li>
+                    <li><a href="history.html">发展历史</a></li>
+                    <li><a href="about.html">关于小沙盒</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>联系方式</h3>
+                <div class="contact-chips">
+                    <button class="contact-chip" type="button" data-copy="2439905184"
+                        aria-label="QQ 2439905184（点击复制）">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-4-.9L3 20l1-4.5a8.4 8.4 0 1 1 17-4Z" />
+                        </svg>
+                        QQ <strong>2439905184</strong>
+                    </button>
+                    <button class="contact-chip" type="button" data-copy="13023335265"
+                        aria-label="微信 13023335265（点击复制）">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="3" />
+                            <path d="m7 10 5 3.5L17 10" />
+                        </svg>
+                        微信 <strong>13023335265</strong>
+                    </button>
+                </div>
+                <p class="copy-hint">点击号码即可复制</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2020–2026 小沙盒工作室</span>
+            <span>小小的沙盒，无限的世界。</span>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
+
 </html>

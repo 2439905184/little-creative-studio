@@ -1,27 +1,242 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="小沙盒工作室的发展历史：从成立到游戏与软件的重要节点。">
+    <meta name="theme-color" content="#0f4c81">
+    <title>发展历史 | 小沙盒工作室</title>
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232185d0'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E6%B2%99%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js" defer></script>
 </head>
-<body>
-    <h1>工作室发展经历</h1>
-    <h2>游戏</h2>
-    <p>2020年8月2日——工作室成立</p>
-    <p>2020-04-17—— 第一款游戏 冲击 taptap发布</p>
-    <p>2020-08-06—— 第二款游戏 水果下落消除 taptap发布</p>
-    <p>2020-09-12—— 第三款游戏 音乐键盘手 taptap发布</p>
-    <p>2020-10-06—— 第四款游戏 贪吃是 taptap代发行</p>
-    <p>2021-02-21—— 第五款游戏 点击小沙盒 taptap发布</p>
-    <p>2021-05-29—— 第六款游戏 手指跳跃 taptap代发行</p>
-    <p>2021-08-02 华强买瓜 沙雕游戏发布 0.1测试版<img width="200px" src="https://images.gitee.com/uploads/images/2021/0812/165520_a88fe72f_4804503.png"></p>
 
-    <h2>软件</h2>
-    <p>2021-02-05 EasyAvgFrameWork 开源视觉小说框架 1.0稳定版发布</p>
-    <p>2021-02-08 EasyAvgFrameWork 1.3.2 框架细节更新</p>
-    <p>2021-07-31 love-builder 0.2发布 love2d打包器 aardio语言开发</p>
-    <p>2021-08-13 PocketPlugin 1.4.1发布 godot广告插件</p>
+<body>
+    <header class="site-header">
+        <div class="nav-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">沙</span>
+                <span class="brand-text">小沙盒工作室<small>Little Sandbox Studio</small></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="主导航">
+                <a href="game.html">游戏</a>
+                <a href="software.html">软件</a>
+                <a href="website.html">网站</a>
+                <a href="https://www.missevan.com/mdrama/66736" target="_blank" rel="noopener">自制音乐</a>
+                <a href="anime.html">自制动画</a>
+
+                <div class="nav-more">
+                    <button class="more-btn" type="button" aria-expanded="false" aria-controls="moreMenu">
+                        更多
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="more-menu" id="moreMenu">
+                        <a href="mulitmedia.html">多媒体作品集</a>
+                        <a href="https://space.bilibili.com/26680057?spm_id_from=333.1007.0.0" target="_blank"
+                            rel="noopener">B站官方号</a>
+                        <a href="jishu.html">技术研究</a>
+                        <a href="history.html" aria-current="page">发展历史</a>
+                        <a href="about.html">关于小沙盒</a>
+                        <a href="pgy.html">蒲公英内测分发上的app</a>
+                        <a href="contributing.html">开源软件贡献</a>
+                        <a href="年度总结.html">年度总结视频合集</a>
+                    </div>
+                </div>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="wrap">
+                <nav class="breadcrumb" aria-label="面包屑">
+                    <a href="index.html">首页</a>
+                    <span class="sep" aria-hidden="true">/</span>
+                    <span aria-current="page">发展历史</span>
+                </nav>
+                <div class="page-heading">
+                    <span class="page-icon" aria-hidden="true">史</span>
+                    <div>
+                        <span class="kicker">History</span>
+                        <h1>工作室发展经历</h1>
+                    </div>
+                </div>
+                <p class="page-lead">从 2020 年 8 月 2 日成立开始，记录工作室在游戏与软件上的每一步。</p>
+            </div>
+        </section>
+
+        <div class="wrap page-body">
+            <section class="content-section" aria-labelledby="history-games" data-reveal>
+                <div class="section-head compact">
+                    <span class="kicker">Games</span>
+                    <h2 id="history-games">游戏</h2>
+                </div>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2020-08-02">2020.08.02</time>
+                            <p>工作室成立</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2020-04-17">2020.04.17</time>
+                            <p>第一款游戏 <strong>冲击</strong> taptap 发布</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2020-08-06">2020.08.06</time>
+                            <p>第二款游戏 <strong>水果下落消除</strong> taptap 发布</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2020-09-12">2020.09.12</time>
+                            <p>第三款游戏 <strong>音乐键盘手</strong> taptap 发布</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2020-10-06">2020.10.06</time>
+                            <p>第四款游戏 <strong>贪吃是</strong> taptap 代发行</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2021-02-21">2021.02.21</time>
+                            <p>第五款游戏 <strong>点击小沙盒</strong> taptap 发布</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2021-05-29">2021.05.29</time>
+                            <p>第六款游戏 <strong>手指跳跃</strong> taptap 代发行</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2021-08-02">2021.08.02</time>
+                            <p><strong>华强买瓜</strong> 沙雕游戏发布 0.1 测试版</p>
+                            <figure class="timeline-media">
+                                <img src="https://images.gitee.com/uploads/images/2021/0812/165520_a88fe72f_4804503.png"
+                                    width="200" alt="华强买瓜游戏画面" loading="lazy">
+                            </figure>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="content-section" aria-labelledby="history-software" data-reveal>
+                <div class="section-head compact">
+                    <span class="kicker">Software</span>
+                    <h2 id="history-software">软件</h2>
+                </div>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2021-02-05">2021.02.05</time>
+                            <p>EasyAvgFrameWork 开源视觉小说框架 1.0 稳定版发布</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2021-02-08">2021.02.08</time>
+                            <p>EasyAvgFrameWork 1.3.2 框架细节更新</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2021-07-31">2021.07.31</time>
+                            <p>love-builder 0.2 发布，love2d 打包器，aardio 语言开发</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-card">
+                            <time class="timeline-date" datetime="2021-08-13">2021.08.13</time>
+                            <p>PocketPlugin 1.4.1 发布，godot 广告插件</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="cta-panel" aria-labelledby="history-more" data-reveal>
+                <span class="kicker">Works</span>
+                <h2 id="history-more">继续往下走</h2>
+                <p>历史还在继续，新的游戏、软件与创作会陆续整理到这里。</p>
+                <div class="cta-actions">
+                    <a class="btn btn-primary" href="game.html">看看游戏作品</a>
+                    <a class="btn btn-ghost" href="software.html">看看软件作品</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark" aria-hidden="true">沙</span>
+                <div>
+                    <strong>小沙盒工作室</strong>
+                    <p>自由 · 平等 · 健康 · 合作 · 共享 · 互利共赢<br>小沙子们联合起来，就是无限沙盒世界。</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="game.html">游戏</a></li>
+                    <li><a href="software.html">软件</a></li>
+                    <li><a href="website.html">网站</a></li>
+                    <li><a href="mulitmedia.html">多媒体作品集</a></li>
+                    <li><a href="history.html">发展历史</a></li>
+                    <li><a href="about.html">关于小沙盒</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>联系方式</h3>
+                <div class="contact-chips">
+                    <button class="contact-chip" type="button" data-copy="2439905184"
+                        aria-label="QQ 2439905184（点击复制）">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-4-.9L3 20l1-4.5a8.4 8.4 0 1 1 17-4Z" />
+                        </svg>
+                        QQ <strong>2439905184</strong>
+                    </button>
+                    <button class="contact-chip" type="button" data-copy="13023335265"
+                        aria-label="微信 13023335265（点击复制）">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="3" />
+                            <path d="m7 10 5 3.5L17 10" />
+                        </svg>
+                        微信 <strong>13023335265</strong>
+                    </button>
+                </div>
+                <p class="copy-hint">点击号码即可复制</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2020–2026 小沙盒工作室</span>
+            <span>小小的沙盒，无限的世界。</span>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
+
 </html>
